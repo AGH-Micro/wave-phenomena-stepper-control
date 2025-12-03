@@ -47,7 +47,7 @@ void setup() {
 }
 
 void loop() {
-  rotate(60, 'F', 10);
-  rotate(60, 'B', 10);
+  rotate(60, 'F', 3); //angle = 60, direction = wskazówki zegara, prędkość = 3
+  rotate(60, 'B', 3); //angle = 60, direction = przeciwnie do wskazówek zegara, prędkość = 3
   delay(100);
 }
